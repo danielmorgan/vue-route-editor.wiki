@@ -1,1 +1,1 @@
-Welcome to the vue-route-editor wiki!
+[Notes](../Notes)
