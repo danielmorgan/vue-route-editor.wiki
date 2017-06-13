@@ -1,8 +1,8 @@
 ## Initially...
 
 * [x] Display mapbox-gl-js map.
-* [ ] Create some GeoJSON test data, simulating what the server component will spit out from a recorded track.
-* [ ] Create a track loader sidebar - shows a list of tracks from the server (or local JSON files in this case).
+* [x] Create some GeoJSON test data, simulating what the server component will spit out from a recorded track.
+* [x] Create a track loader sidebar - shows a list of tracks from the server (or local JSON files in this case).
 * [ ] Selecting a track will create a copy in one of the offline storage mechanisms.
 * [ ] You're then editing that file and constantly updating the offline store, when you're done there should be an option to POST it to the server. I can figure out the exact flow for that later (overwrite previous track, create new one, version named tracks?).
 
